@@ -1,0 +1,14 @@
+cat > .gitignore <<'EOF'
+# Robot Framework outputs
+log.html
+report.html
+output.xml
+*.png
+*.log
+
+# Appium log
+appium.log
+
+# macOS
+.DS_Store
+EOF
